@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-09 12:14+0000\n"
-"PO-Revision-Date: 2026-12-21 11:00+0000\n"
+"PO-Revision-Date: 2026-12-21 12:43+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/wafer/wafer/sv/>"
@@ -352,7 +352,7 @@ msgstr "Schemakrockar hittades."
 
 #: wafer/schedule/admin.py:187
 msgid "Duplicate schedule items found in schedule."
-msgstr ""
+msgstr "Dubbletter av schemaposter hittades i schemat."
 
 #: wafer/schedule/admin.py:190
 msgid "Schedule items with no talk or page asigned found in schedule."
@@ -575,6 +575,8 @@ msgid ""
 "Let the online attendees know that they can ask questions, but to use <code>!"
 "question</code> so that they show up."
 msgstr ""
+"Informera onlinedeltagarna om att de kan ställa frågor, men att de ska "
+"använda <code>!question</code> för att frågorna ska visas."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:27
 msgid "Ask the audience to give them a round of applause to begin the talk."
@@ -595,6 +597,10 @@ msgid ""
 "speaker starts 10 minutes late, then they still get their full 30 minutes, "
 "and 5 minutes of Q&A."
 msgstr ""
+"Tiderna nedan är endast ungefärliga. Vi brukar till exempel ha 15 minuters "
+"marginal för ett 30-minutersföredrag i en schemalagd 45-minuterspass, så om "
+"talaren börjar 10 minuter sent får hen ändå sina 30 minuter och 5 minuter "
+"för frågor och svar."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:35
 msgid ""
@@ -638,6 +644,8 @@ msgid ""
 "EVERY audience member who is asking questions is using the handheld "
 "microphone (otherwise online viewers won't hear them)"
 msgstr ""
+"ALLA åhörare som ställer frågor använder den trådlösa handmikrofonen (annars "
+"hör inte onlinetittarna dem)"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:53
 msgid ""
