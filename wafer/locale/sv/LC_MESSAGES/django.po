@@ -8,130 +8,141 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-09 12:14+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-21 12:44+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/wafer/wafer/sv/>"
+"\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: wafer/compare/admin.py:22
 msgid "Last Modified"
-msgstr ""
+msgstr "Senast ändrad"
 
 #: wafer/compare/admin.py:27
 msgid "Today"
-msgstr ""
+msgstr "I dag"
 
 #: wafer/compare/admin.py:28
 msgid "Since yesterday"
-msgstr ""
+msgstr "Sedan i går"
 
 #: wafer/compare/admin.py:29
 msgid "In the last 7 days"
-msgstr ""
+msgstr "De senaste 7 dagarna"
 
 #: wafer/compare/admin.py:30
 msgid "In the last 30 days"
-msgstr ""
+msgstr "De senaste 30 dagarna"
 
 #: wafer/compare/admin.py:140
 #, python-format
 msgid "Comparing current %(model)s with revision created %(date)s"
-msgstr ""
+msgstr "Jämför aktuell %(model)s med revisionen från %(date)s"
 
 #: wafer/compare/templates/admin/wafer.compare/change_form.html:6
 msgid "History"
-msgstr ""
+msgstr "Historik"
 
 #: wafer/compare/templates/admin/wafer.compare/change_form.html:9
 msgid "Compare Versions"
-msgstr ""
+msgstr "Jämför versioner"
 
 #: wafer/compare/templates/admin/wafer.compare/change_form.html:13
 msgid "View on site"
-msgstr ""
+msgstr "Visa på webbplatsen"
 
 #: wafer/compare/templates/admin/wafer.compare/compare.html:6
 msgid "Compare"
-msgstr ""
+msgstr "Jämför"
 
 #: wafer/compare/templates/admin/wafer.compare/compare.html:7
 #, python-format
 msgid "%(name)s"
-msgstr ""
+msgstr "%(name)s"
 
 #: wafer/compare/templates/admin/wafer.compare/compare.html:19
 #: wafer/pages/templates/wafer.pages/page_compare.html:24
 msgid "No differences found"
-msgstr ""
+msgstr "Inga skillnader hittades"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:6
 msgid "Home"
-msgstr ""
+msgstr "Hem"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:10
 #, python-format
 msgid "Compare %(name)s"
-msgstr ""
+msgstr "Jämför %(name)s"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:17
 msgid ""
 "Choose a date from the list below to compare the current version to a "
 "previous version of this object."
 msgstr ""
+"Välj ett datum i listan nedan för att jämföra den aktuella versionen med en "
+"tidigare version av objektet."
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:27
 msgid "Date/time"
-msgstr ""
+msgstr "Datum/tid"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:28
 msgid "User"
-msgstr ""
+msgstr "Användare"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:29
 msgid "Comment"
-msgstr ""
+msgstr "Kommentar"
 
 #: wafer/compare/templates/admin/wafer.compare/compare_list.html:51
 msgid ""
 "This object doesn't have a change history. It probably wasn't added via this "
 "admin site."
 msgstr ""
+"Objektet saknar ändringshistorik. Det lades troligen inte till via den här "
+"administrationssidan."
 
 #: wafer/pages/models.py:49
 msgid "Last component of the page URL"
-msgstr ""
+msgstr "Sista delen av sidans URL"
 
 #: wafer/pages/models.py:53
 msgid "Markdown contents for the page."
-msgstr ""
+msgstr "Sidans Markdown-innehåll"
 
 #: wafer/pages/models.py:55
 msgid "Whether to include in menus."
-msgstr ""
+msgstr "Om sidan ska ingå i menyer"
 
 #: wafer/pages/models.py:58
 msgid "Ordering in the menu (smaller numbers come first)"
-msgstr ""
+msgstr "Ordning i menyn (lägre nummer visas först)"
 
 #: wafer/pages/models.py:63
 msgid ""
 "Whether to exclude this page from the static version of the site (Container "
 "pages, etc.)"
 msgstr ""
+"Om sidan ska uteslutas från den statiska versionen av webbplatsen (till "
+"exempel samlingssidor)"
 
 #: wafer/pages/models.py:68
 msgid "Images and other files for use in the content markdown field."
-msgstr ""
+msgstr "Bilder och andra filer för fältet med innehåll i Markdown"
 
 #: wafer/pages/models.py:74
 msgid ""
 "People associated with this page for display in the schedule (Session "
 "chairs, panelists, etc.)"
 msgstr ""
+"Personer knutna till sidan som visas i schemat (sessionsordförande, "
+"paneldeltagare med flera)"
 
 #: wafer/pages/models.py:79
 msgid ""
@@ -139,79 +150,82 @@ msgid ""
 "negative value means this page is not dynamic and it will be not be "
 "regenerated until it is next edited."
 msgstr ""
+"Tid i sekunder som sidans dynamiska innehåll ska cachas. Ett negativt värde "
+"betyder att sidan inte är dynamisk och inte skapas på nytt förrän den "
+"redigeras."
 
 #: wafer/pages/models.py:156
 msgid "Circular reference in parent."
-msgstr ""
+msgstr "Cirkulär referens i överordnad sida."
 
 #: wafer/pages/models.py:172
 msgid "Duplicate parent/slug combination."
-msgstr ""
+msgstr "Dubblett av kombinationen överordnad sida och sidnamn."
 
 #: wafer/pages/templates/wafer.pages/page.html:10
 #: wafer/talks/templates/wafer.talks/talk.html:18
 #: wafer/talks/templates/wafer.talks/talk_form.html:33
 #: wafer/users/templates/wafer.users/snippets/profile_40-talks.html:72
 msgid "Edit"
-msgstr ""
+msgstr "Redigera"
 
 #: wafer/pages/templates/wafer.pages/page.html:13
 msgid "Compare to Previous version"
-msgstr ""
+msgstr "Jämför med föregående version"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:6
 msgid "Comparing Page"
-msgstr ""
+msgstr "Jämför sida"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:8
 #, python-format
 msgid "Last Saved: %(cur_date)s by %(cur_author)s"
-msgstr ""
+msgstr "Senast sparad: %(cur_date)s av %(cur_author)s"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:11
 #, python-format
 msgid "Comparing to version saved: %(prev_date)s by %(prev_author)s"
-msgstr ""
+msgstr "Jämför med versionen som sparades: %(prev_date)s av %(prev_author)s"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:33
 msgid "Compare to next older version"
-msgstr ""
+msgstr "Jämför med nästa äldre version"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:37
 msgid "Return to Page"
-msgstr ""
+msgstr "Tillbaka till sidan"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:41
 msgid "Compare to next newer version"
-msgstr ""
+msgstr "Jämför med nästa nyare version"
 
 #: wafer/pages/templates/wafer.pages/page_compare.html:46
 msgid "No previous versions to compare to"
-msgstr ""
+msgstr "Inga tidigare versioner att jämföra med"
 
 #: wafer/pages/templates/wafer.pages/page_form.html:5
 #, python-format
 msgid "Editing Page: %(page)s - %(WAFER_CONFERENCE_NAME)s"
-msgstr ""
+msgstr "Redigerar sida: %(page)s - %(WAFER_CONFERENCE_NAME)s"
 
 #: wafer/pages/templates/wafer.pages/page_form.html:12
 msgid "Edit Page"
-msgstr ""
+msgstr "Redigera sida"
 
 #: wafer/registration/forms.py:18
 #: wafer/registration/templates/registration/login.html:16
 #: wafer/registration/templates/registration/registration_form.html:5
 msgid "Sign up"
-msgstr ""
+msgstr "Registrera dig"
 
 #: wafer/registration/forms.py:33
 #: wafer/registration/templates/registration/login.html:11
 msgid "Log in"
-msgstr ""
+msgstr "Logga in"
 
 #: wafer/registration/templates/registration/activate.html:4
 msgid "Oops, account activation failed"
-msgstr ""
+msgstr "Kontot kunde inte aktiveras"
 
 #: wafer/registration/templates/registration/activate.html:8
 #, python-format
@@ -220,25 +234,28 @@ msgid ""
 "href=\"%(register_url)s\">try again</a> or <a "
 "href=\"%(contact_url)s\">contact our admins</a>."
 msgstr ""
+"Det verkar ha uppstått problem när ditt konto skulle aktiveras. <a href=\"%"
+"(register_url)s\">Försök igen</a> eller <a href=\"%(contact_url)s\">kontakta "
+"våra administratörer</a>."
 
 #: wafer/registration/templates/registration/activation_complete.html:4
 msgid "Activation complete"
-msgstr ""
+msgstr "Aktiveringen är klar"
 
 #: wafer/registration/templates/registration/activation_complete.html:7
 #, python-format
 msgid ""
 "Your account is now activated! Please <a href=\"%(login_url)s\">log in</a>."
-msgstr ""
+msgstr "Ditt konto är nu aktiverat! <a href=\"%(login_url)s\">Logga in</a>."
 
 #: wafer/registration/templates/registration/activation_complete.html:13
 #: wafer/registration/templates/registration/registration_complete.html:13
 msgid "Note that registration for the conference is a separate step."
-msgstr ""
+msgstr "Observera att registrering till konferensen är ett separat steg."
 
 #: wafer/registration/templates/registration/activation_complete.html:16
 msgid "You can now log in and start the conference registration process."
-msgstr ""
+msgstr "Du kan nu logga in och påbörja konferensregistreringen."
 
 #: wafer/registration/templates/registration/activation_email.txt:5
 #, python-format
@@ -263,6 +280,24 @@ msgid ""
 " %(WAFER_CONFERENCE_NAME)s\n"
 " http://%(domain)s%(index_url)s\n"
 msgstr ""
+"Hej,\n"
+"\n"
+"TL;DR Klicka på https://%(domain)s%(activation_url)s\n"
+"\n"
+"Tack för att du registrerade dig för %(WAFER_CONFERENCE_NAME)s.\n"
+"\n"
+"Följ länken ovan för att verifiera din e-postadress och aktivera kontot. Du "
+"har %(expiration_days)s dagar på dig.\n"
+"\n"
+"Vi hoppas att vi ses snart.\n"
+"\n"
+"Tack,\n"
+"\n"
+"Webbplatsen för %(WAFER_CONFERENCE_NAME)s.\n"
+"\n"
+"-- \n"
+" %(WAFER_CONFERENCE_NAME)s\n"
+" http://%(domain)s%(index_url)s\n"
 
 #: wafer/registration/templates/registration/activation_email_subject.txt:2
 #, python-format
@@ -271,27 +306,30 @@ msgid ""
 "Activate your %(WAFER_CONFERENCE_NAME)s account [%(expiration_days)s days "
 "left]\n"
 msgstr ""
+"\n"
+"Aktivera ditt konto för %(WAFER_CONFERENCE_NAME)s [%(expiration_days)s dagar "
+"kvar]\n"
 
 #: wafer/registration/templates/registration/login.html:18
 #, python-format
 msgid "Not registered? Please <a href=\"%(signup_url)s\">sign up</a>."
-msgstr ""
+msgstr "Inte registrerad? <a href=\"%(signup_url)s\">Registrera dig</a>."
 
 #: wafer/registration/templates/registration/login.html:22
 msgid "Shared/Social Log in and Sign up"
-msgstr ""
+msgstr "Gemensam/social inloggning och registrering"
 
 #: wafer/registration/templates/registration/logout.html:7
 msgid "Logged out"
-msgstr ""
+msgstr "Utloggad"
 
 #: wafer/registration/templates/registration/logout.html:9
 msgid "You've been logged out."
-msgstr ""
+msgstr "Du har loggats ut."
 
 #: wafer/registration/templates/registration/registration_complete.html:4
 msgid "Account creation almost complete"
-msgstr ""
+msgstr "Kontot är nästan skapat"
 
 #: wafer/registration/templates/registration/registration_complete.html:6
 #, python-format
@@ -300,241 +338,257 @@ msgid ""
 "sent you an e-mail. Please follow the instructions in it to activate your "
 "account."
 msgstr ""
+"Tack för att du skapade ett konto för %(WAFER_CONFERENCE_NAME)s. Vi har "
+"skickat ett e-postmeddelande till dig. Följ anvisningarna i det för att "
+"aktivera kontot."
 
 #: wafer/registration/templates/registration/registration_complete.html:16
 msgid "You can register after your account is activated."
-msgstr ""
+msgstr "Du kan registrera dig när kontot har aktiverats."
 
 #: wafer/schedule/admin.py:184
 msgid "Clashes found in schedule."
-msgstr ""
+msgstr "Schemakrockar hittades."
 
 #: wafer/schedule/admin.py:187
 msgid "Duplicate schedule items found in schedule."
-msgstr ""
+msgstr "Dubbletter av schemaposter hittades i schemat."
 
 #: wafer/schedule/admin.py:190
 msgid "Schedule items with no talk or page asigned found in schedule."
 msgstr ""
+"Schemaposter utan tilldelat föredrag eller tilldelad sida hittades i schemat."
 
 #: wafer/schedule/admin.py:193
 msgid "Schedule items with both a talk and a page asigned found in schedule."
-msgstr ""
+msgstr "Schemaposter med både föredrag och sida hittades i schemat."
 
 #: wafer/schedule/admin.py:196
 msgid ""
 "Schedule items with a talk an incorrect state asigned found in schedule."
-msgstr ""
+msgstr "Schemaposter med föredrag i felaktigt tillstånd hittades i schemat."
 
 #: wafer/schedule/admin.py:199
 msgid "Non contiguous slots found in schedule."
-msgstr ""
+msgstr "Luckor mellan tidsluckor hittades i schemat."
 
 #: wafer/schedule/admin.py:202
 msgid "Invalid venues found in schedule."
-msgstr ""
+msgstr "Ogiltiga lokaler hittades i schemat."
 
 #: wafer/schedule/admin.py:205
 #: wafer/schedule/templates/admin/scheduleitem_list.html:61
 msgid "Common speaker in simultaneous schedule items"
-msgstr ""
+msgstr "Samma talare i samtidiga schemaposter"
 
 #: wafer/schedule/admin.py:245
 msgid "Block"
-msgstr ""
+msgstr "Block"
 
 #: wafer/schedule/admin.py:297 wafer/schedule/models.py:327
 msgid "Start Time"
-msgstr ""
+msgstr "Starttid"
 
 #: wafer/schedule/admin.py:353
 msgid "Venue"
-msgstr ""
+msgstr "Lokal"
 
 #: wafer/schedule/admin.py:439
 msgid "Additional slots"
-msgstr ""
+msgstr "Ytterligare tidsluckor"
 
 #: wafer/schedule/admin.py:440
 msgid "Create this number of additional slots following this one"
-msgstr ""
+msgstr "Skapa så många ytterligare tidsluckor efter denna"
 
 #: wafer/schedule/admin.py:501
 #, python-format
 msgid "Additional slot %(obj)s added successfully"
-msgstr ""
+msgstr "Ytterligare tidslucka %(obj)s har lagts till"
 
 #: wafer/schedule/admin.py:508
 #, python-format
 msgid "Failed to create new slot - %s"
-msgstr ""
+msgstr "Det gick inte att skapa en ny tidslucka - %s"
 
 #: wafer/schedule/models.py:80
 msgid "Notes or directions that will be useful to conference attendees"
 msgstr ""
+"Anteckningar eller vägbeskrivningar som kan vara användbara för "
+"konferensdeltagarna"
 
 #: wafer/schedule/models.py:84
 msgid "Blocks (days) on which this venue will be used."
-msgstr ""
+msgstr "Block (dagar) då lokalen ska användas."
 
 #: wafer/schedule/models.py:88
 msgid "Venue has video coverage"
-msgstr ""
+msgstr "Lokalen har videobevakning"
 
 #: wafer/schedule/models.py:108
 msgid ""
 "Previous slot if applicable (slots should have either a previous slot OR a "
 "start time set)"
 msgstr ""
+"Föregående tidslucka om tillämpligt (ange antingen föregående tidslucka "
+"eller starttid)"
 
 #: wafer/schedule/models.py:114
 msgid "Start time (if no previous slot selected)"
-msgstr ""
+msgstr "Starttid (om ingen föregående tidslucka valts)"
 
 #: wafer/schedule/models.py:116
 msgid "Slot end time"
-msgstr ""
+msgstr "Tidsluckans sluttid"
 
 #: wafer/schedule/models.py:119
 msgid "Identifier for use in the admin panel"
-msgstr ""
+msgstr "Identifierare för administrationspanelen"
 
 #: wafer/schedule/models.py:154
 msgid "Start Date & Time"
-msgstr ""
+msgstr "Startdatum och tid"
 
 #: wafer/schedule/models.py:182
 msgid "Schedule Block"
-msgstr ""
+msgstr "Schemablock"
 
 #: wafer/schedule/models.py:241
 msgid "Additional details (if required)"
-msgstr ""
+msgstr "Ytterligare uppgifter (om det behövs)"
 
 #: wafer/schedule/models.py:245
 msgid "Notes for the conference organisers"
-msgstr ""
+msgstr "Anteckningar för konferensarrangörerna"
 
 #: wafer/schedule/models.py:249
 msgid "Custom css class for this schedule item"
-msgstr ""
+msgstr "Anpassad CSS-klass för den här schemaposten"
 
 #: wafer/schedule/models.py:253
 msgid "Expand to neighbouring venues"
-msgstr ""
+msgstr "Utöka till angränsande lokaler"
 
 #: wafer/schedule/models.py:257
 msgid "Date & Time this was last updated"
-msgstr ""
+msgstr "Datum och tid för senaste uppdatering"
 
 #: wafer/schedule/models.py:286
 msgid "Talk Type & Track CSS classes"
-msgstr ""
+msgstr "CSS-klasser för föredragstyp och spår"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:10
 msgid "Errors in the schedule"
-msgstr ""
+msgstr "Fel i schemat"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:13
 msgid "Clashes"
-msgstr ""
+msgstr "Krockar"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:25
 msgid "Validation errors"
-msgstr ""
+msgstr "Valideringsfel"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:33
 msgid "Items in the schedule with non-contiguous slots"
-msgstr ""
+msgstr "Schemaposter med tidsluckor som inte följer på varandra"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:41
 msgid "Duplicates in the schedule"
-msgstr ""
+msgstr "Dubbletter i schemat"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:49
 msgid "Venues assigned on days they are not available"
-msgstr ""
+msgstr "Lokaler tilldelade dagar då de inte är tillgängliga"
 
 #: wafer/schedule/templates/admin/scheduleitem_list.html:82
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:10
 msgid "Edit schedule"
-msgstr ""
+msgstr "Redigera schema"
 
 #: wafer/schedule/templates/admin/slot_list.html:10
 msgid "Errors in the slots"
-msgstr ""
+msgstr "Fel i tidsluckorna"
 
 #: wafer/schedule/templates/admin/slot_list.html:13
 msgid "Overlapping slots"
-msgstr ""
+msgstr "Överlappande tidsluckor"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_base.html:5
 #: wafer/schedule/templates/wafer.schedule/checklist_item.html:3
 #: wafer/schedule/templates/wafer.schedule/checklist_venue.html:3
 msgid "Session Chair Checklist"
-msgstr ""
+msgstr "Checklista för sessionsordförande"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:11
 msgid "Notes"
-msgstr ""
+msgstr "Anteckningar"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:14
 msgid "Preparation Checklist"
-msgstr ""
+msgstr "Förberedelselista"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:16
 msgid ""
 "Introduce yourself to the speaker and confirm their talk description and how "
 "to pronounce their names"
 msgstr ""
+"Presentera dig för talaren och bekräfta föredragsbeskrivningen och hur "
+"namnen uttalas"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:17
 msgid "Ask if there is anything you need to take note of."
-msgstr ""
+msgstr "Fråga om det är något du behöver känna till."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:18
 msgid ""
 "Show the speaker cards that indicate how close they are to the end of the "
 "talk"
-msgstr ""
+msgstr "Visa korten för talaren som anger hur mycket tid som återstår"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:19
 msgid ""
 "Make sure the speaker has tested their laptop with the projector (AV team "
 "may need to assist)"
 msgstr ""
+"Se till att talaren har testat sin bärbara dator med projektorn (AV-teamet "
+"kan behöva hjälpa till)"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:20
 msgid ""
 "Make sure the speaker is familiar with their microphone (AV team may need to "
 "assist)"
 msgstr ""
+"Se till att talaren känner till hur mikrofonen fungerar (AV-teamet kan "
+"behöva hjälpa till)"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:23
 msgid "Talk checklist"
-msgstr ""
+msgstr "Checklista för föredraget"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:25
 msgid "At the start, introduce the speaker and the talk,"
-msgstr ""
+msgstr "Presentera talaren och föredraget i början,"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:26
 msgid ""
 "Let the online attendees know that they can ask questions, but to use <code>!"
 "question</code> so that they show up."
 msgstr ""
+"Informera onlinedeltagarna om att de kan ställa frågor, men att de ska "
+"använda <code>!question</code> för att frågorna ska visas."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:27
 msgid "Ask the audience to give them a round of applause to begin the talk."
-msgstr ""
+msgstr "Be publiken applådera för att inleda föredraget."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:30
 msgid "During the talk"
-msgstr ""
+msgstr "Under föredraget"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:32
 msgid "Warn the speaker with the cards when their talk is about to end"
-msgstr ""
+msgstr "Varna talaren med korten när föredraget snart är slut"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:34
 msgid ""
@@ -543,324 +597,338 @@ msgid ""
 "speaker starts 10 minutes late, then they still get their full 30 minutes, "
 "and 5 minutes of Q&A."
 msgstr ""
+"Tiderna nedan är endast ungefärliga. Vi brukar till exempel ha 15 minuters "
+"marginal för ett 30-minutersföredrag i en schemalagd 45-minuterspass, så om "
+"talaren börjar 10 minuter sent får hen ändå sina 30 minuter och 5 minuter "
+"för frågor och svar."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:35
 msgid ""
 "So note the actual times next to the suggested ones, depending on when the "
 "speaker actually starts."
 msgstr ""
+"Notera de faktiska tiderna bredvid de föreslagna, beroende på när talaren "
+"verkligen börjar."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:39
 msgid "Time of talk end"
-msgstr ""
+msgstr "Tid då föredraget slutar"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:41
 #, python-format
 msgid "Time %(minutes)s minutes before talk end"
-msgstr ""
+msgstr "Tid %(minutes)s minuter före föredragets slut"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:44
 msgid "WARNING: No time and day specified for this talk"
-msgstr ""
+msgstr "VARNING: Ingen tid eller dag har angetts för föredraget"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:48
 msgid "Q&amp;A"
-msgstr ""
+msgstr "Frågor &amp; svar"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:49
 msgid "When the speaker has finished, and there is time for questions:"
-msgstr ""
+msgstr "När talaren är klar och det finns tid för frågor:"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:51
 msgid ""
 "Thank the speaker and compliment them on the talk, and announce that they "
 "are ready for Q&amp;A"
 msgstr ""
+"Tacka talaren för föredraget och beröm det. Meddela att det är dags för "
+"frågor och svar"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:52
 msgid ""
 "EVERY audience member who is asking questions is using the handheld "
 "microphone (otherwise online viewers won't hear them)"
 msgstr ""
+"ALLA åhörare som ställer frågor använder handmikrofonen (annars hör inte "
+"onlinetittarna dem)"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:53
 msgid ""
 "When there are no more questions, or there is no more time left, thank the "
 "speaker again and ask for a final applause"
 msgstr ""
+"När det inte finns fler frågor eller mer tid, tacka talaren igen och be om "
+"en sista applåd"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:56
 msgid "Post talk"
-msgstr ""
+msgstr "Efter föredraget"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_item_detail.html:58
 msgid "Make sure the microphones are turned off and returned to the AV desk."
-msgstr ""
+msgstr "Se till att mikrofonerna stängs av och återlämnas till AV-disken."
 
 #: wafer/schedule/templates/wafer.schedule/checklist_venue.html:5
 msgid "Session Chair Checklists"
-msgstr ""
+msgstr "Checklistor för sessionsordförande"
 
 #: wafer/schedule/templates/wafer.schedule/checklist_venue.html:16
 msgid "No scheduled talks in this venue."
-msgstr ""
+msgstr "Inga föredrag är schemalagda i den här lokalen."
 
 #: wafer/schedule/templates/wafer.schedule/current.html:3
 #: wafer/schedule/templates/wafer.schedule/current.html:6
 msgid "Happening now"
-msgstr ""
+msgstr "Pågår nu"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:10
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:20
 msgid "This is a draft that is not visible to the public"
-msgstr ""
+msgstr "Det här är ett utkast som inte visas offentligt"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:17
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:18
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:27
 msgid "Validation errors:"
-msgstr ""
+msgstr "Valideringsfel:"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:26
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:36
 msgid "<p>The final schedule has not been published yet.</p>"
-msgstr ""
+msgstr "<p>Det slutliga schemat har ännu inte publicerats.</p>"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:30
 msgid "<p>Nothing happening right now.</p>"
-msgstr ""
+msgstr "<p>Ingenting pågår just nu.</p>"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:39
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:64
 msgid "Time"
-msgstr ""
+msgstr "Tid"
 
 #: wafer/schedule/templates/wafer.schedule/current.html:87
 msgid "Last updated"
-msgstr ""
+msgstr "Senast uppdaterad"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:4
 msgid "Edit Schedule"
-msgstr ""
+msgstr "Redigera schema"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:32
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:37
 #, python-format
 msgid "(Block %(block_id)s)"
-msgstr ""
+msgstr "(Block %(block_id)s)"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:42
 msgid "Schedule Editor"
-msgstr ""
+msgstr "Schemaredigerare"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:71
 msgid "Close"
-msgstr ""
+msgstr "Stäng"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:78
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:141
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:167
 #: wafer/talks/models.py:157 wafer/talks/templates/wafer.talks/talk.html:122
 msgid "Cancelled"
-msgstr ""
+msgstr "Inställt"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:90
 msgid "Bucket"
-msgstr ""
+msgstr "Hink"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:99
 msgid "Unassigned Talks"
-msgstr ""
+msgstr "Ej schemalagda föredrag"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:106
 msgid "All Talks"
-msgstr ""
+msgstr "Alla föredrag"
 
 #: wafer/schedule/templates/wafer.schedule/edit_schedule.html:111
 msgid "Pages"
-msgstr ""
+msgstr "Sidor"
 
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:3
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:15
 msgid "Schedule"
-msgstr ""
+msgstr "Schema"
 
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:45
 msgid "Previous"
-msgstr ""
+msgstr "Föregående"
 
 #: wafer/schedule/templates/wafer.schedule/full_schedule.html:49
 msgid "Next"
-msgstr ""
+msgstr "Nästa"
 
 #: wafer/settings.py:350
 msgid "Twitter Profile link"
-msgstr ""
+msgstr "Länk till Twitter-profil"
 
 #: wafer/settings.py:351
 msgid "Fediverse Profile link"
-msgstr ""
+msgstr "Länk till fediverse-profil"
 
 #: wafer/settings.py:352
 msgid "Other Social"
-msgstr ""
+msgstr "Andra sociala nätverk"
 
 #: wafer/settings.py:358
 msgid "github profile"
-msgstr ""
+msgstr "GitHub-profil"
 
 #: wafer/settings.py:359
 msgid "gitlab profile"
-msgstr ""
+msgstr "GitLab-profil"
 
 #: wafer/settings.py:360
 msgid "bitbucket profile"
-msgstr ""
+msgstr "Bitbucket-profil"
 
 #: wafer/sponsors/models.py:36
 msgid "Currency symbol for the sponsorship amount."
-msgstr ""
+msgstr "Valutasymbol för sponsorbeloppet."
 
 #: wafer/sponsors/models.py:39
 msgid "Amount to be sponsored."
-msgstr ""
+msgstr "Belopp att sponsra med."
 
 #: wafer/sponsors/models.py:41
 msgid "One sentence overview of the package."
-msgstr ""
+msgstr "Översikt av paketet i en mening."
 
 #: wafer/sponsors/models.py:43
 msgid "Describe what the package gives the sponsor."
-msgstr ""
+msgstr "Beskriv vad sponsorn får med paketet."
 
 #: wafer/sponsors/models.py:46
 msgid "Images and other files for use in the description markdown field."
-msgstr ""
+msgstr "Bilder och andra filer för fältet med beskrivning i Markdown."
 
 #: wafer/sponsors/models.py:52
 msgid ""
 "Optional symbol to display in the sponsors list next to sponsors who have "
 "taken this package, (for example *)."
 msgstr ""
+"Valfri symbol som visas i sponsorlistan bredvid sponsorer som har valt "
+"paketet, till exempel *."
 
 #: wafer/sponsors/models.py:73
 msgid "Write some nice things about the sponsor."
-msgstr ""
+msgstr "Skriv något positivt om sponsorn."
 
 #: wafer/sponsors/models.py:76
 msgid "URL to link back to the sponsor if required"
-msgstr ""
+msgstr "URL till sponsorn om det behövs"
 
 #: wafer/sponsors/models.py:112
 #: wafer/sponsors/templates/wafer.sponsors/sponsors.html:4
 #: wafer/sponsors/templates/wafer.sponsors/sponsors.html:8
 msgid "Sponsors"
-msgstr ""
+msgstr "Sponsorer"
 
 #: wafer/sponsors/models.py:113
 msgid "Our sponsors"
-msgstr ""
+msgstr "Våra sponsorer"
 
 #: wafer/sponsors/models.py:114
 msgid "Sponsorship packages"
-msgstr ""
+msgstr "Sponsringspaket"
 
 #: wafer/sponsors/templates/wafer.sponsors/packages.html:6
 msgid "Sponsorship Packages"
-msgstr ""
+msgstr "Sponsringspaket"
 
 #: wafer/sponsors/templates/wafer.sponsors/packages.html:24
 msgid "Total number available:"
-msgstr ""
+msgstr "Totalt tillgängliga:"
 
 #: wafer/sponsors/templates/wafer.sponsors/packages.html:26
 msgid "Packages claimed:"
-msgstr ""
+msgstr "Paket bokade:"
 
 #: wafer/sponsors/templates/wafer.sponsors/packages.html:34
 msgid "No sponsorship packages available yet."
-msgstr ""
+msgstr "Inga sponsringspaket tillgängliga ännu."
 
 #: wafer/sponsors/templates/wafer.sponsors/sponsors.html:45
 msgid "No sponsors yet."
-msgstr ""
+msgstr "Inga sponsorer ännu."
 
 #: wafer/talks/admin.py:23
 msgid "in schedule"
-msgstr ""
+msgstr "i schemat"
 
 #: wafer/talks/admin.py:28
 msgid "Allocated to schedule"
-msgstr ""
+msgstr "Tilldelat till schemat"
 
 #: wafer/talks/admin.py:29
 msgid "Not allocated"
-msgstr ""
+msgstr "Inte tilldelat"
 
 #: wafer/talks/admin.py:41
 msgid "has notes"
-msgstr ""
+msgstr "har anteckningar"
 
 #: wafer/talks/admin.py:46
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: wafer/talks/admin.py:47
 msgid "No"
-msgstr ""
+msgstr "Nej"
 
 #: wafer/talks/admin.py:92
 msgid "Mark selected talks as Submitted"
-msgstr ""
+msgstr "Markera valda föredrag som inskickade"
 
 #: wafer/talks/admin.py:95
 msgid "Mark selected talks as Withdrawn"
-msgstr ""
+msgstr "Markera valda föredrag som tillbakadragna"
 
 #: wafer/talks/admin.py:98
 msgid "Mark selected talks as Cancelled"
-msgstr ""
+msgstr "Markera valda föredrag som inställda"
 
 #: wafer/talks/admin.py:101
 msgid "Mark selected talks as Under consideration"
-msgstr ""
+msgstr "Markera valda föredrag som under behandling"
 
 #: wafer/talks/admin.py:104
 msgid "Mark selected talks as Not Accepted"
-msgstr ""
+msgstr "Markera valda föredrag som inte godkända"
 
 #: wafer/talks/admin.py:107
 msgid "Mark selected talks as Provisionally Accepted"
-msgstr ""
+msgstr "Markera valda föredrag som preliminärt godkända"
 
 #: wafer/talks/admin.py:110
 msgid "Mark selected talks as Accepted"
-msgstr ""
+msgstr "Markera valda föredrag som godkända"
 
 #: wafer/talks/forms.py:124 wafer/users/forms.py:23 wafer/users/forms.py:77
 msgid "Save"
-msgstr ""
+msgstr "Spara"
 
 #: wafer/talks/forms.py:124 wafer/talks/forms.py:192
 msgid "Submit"
-msgstr ""
+msgstr "Skicka in"
 
 #: wafer/talks/forms.py:131
 msgid "Withdraw Talk"
-msgstr ""
+msgstr "Dra tillbaka föredrag"
 
 #: wafer/talks/forms.py:140
 msgid "A reviewer is required, if video is permitted."
-msgstr ""
+msgstr "En granskare krävs om video tillåts."
 
 #: wafer/talks/forms.py:169
 #, python-format
 msgid "(Score range: %(min)d to %(max)d)"
-msgstr ""
+msgstr "(Poängintervall: %(min)d till %(max)d)"
 
 #: wafer/talks/models.py:38
 msgid "The speakers presenting the talk."
-msgstr ""
+msgstr "Talarna som håller föredraget."
 
 #: wafer/talks/models.py:41
 msgid ""
@@ -869,128 +937,132 @@ msgid ""
 "you will have other co-authors, add a note in the notes field, so the "
 "organisers can add them to your talk."
 msgstr ""
+"För att skydda deltagarnas integritet ser du bara dig själv och de "
+"författare som konferensarrangörerna har lagt till i föredraget. Om ni är "
+"fler medförfattare, skriv en anteckning i fältet så att arrangörerna kan "
+"lägga till dem."
 
 #: wafer/talks/models.py:48
 msgid ""
 "<strong>You, as the talk submitter, will be the talk's corresponding author."
 "</strong>"
-msgstr ""
+msgstr "<strong>Du som skickar in föredraget blir dess kontaktperson.</strong>"
 
 #: wafer/talks/models.py:70 wafer/talks/models.py:121 wafer/talks/models.py:435
 msgid "name"
-msgstr ""
+msgstr "namn"
 
 #: wafer/talks/models.py:71 wafer/talks/models.py:122
 msgid "description"
-msgstr ""
+msgstr "beskrivning"
 
 #: wafer/talks/models.py:72 wafer/talks/models.py:123
 msgid "order"
-msgstr ""
+msgstr "ordning"
 
 #: wafer/talks/models.py:74
 msgid "disable submission"
-msgstr ""
+msgstr "inaktivera inskickning"
 
 #: wafer/talks/models.py:78
 msgid "submission deadline"
-msgstr ""
+msgstr "sista inlämningsdag"
 
 #: wafer/talks/models.py:81
 msgid "Deadline for submitting talks of this type"
-msgstr ""
+msgstr "Sista dag att skicka in föredrag av den här typen"
 
 #: wafer/talks/models.py:84
 msgid "accept late submissions"
-msgstr ""
+msgstr "acceptera sena bidrag"
 
 #: wafer/talks/models.py:86
 msgid "Whether submissions after the deadline should be accepted"
-msgstr ""
+msgstr "Om bidrag efter sista inlämningsdag ska godtas"
 
 #: wafer/talks/models.py:89
 msgid "Show authors in speakers list"
-msgstr ""
+msgstr "Visa författare i talarlistan"
 
 #: wafer/talks/models.py:91
 msgid "Whether to show the authors for this talk type in the speakers list"
-msgstr ""
+msgstr "Om författarna för den här föredragstypen ska visas i talarlistan"
 
 #: wafer/talks/models.py:94
 msgid "show pending submissions"
-msgstr ""
+msgstr "visa väntande förslag"
 
 #: wafer/talks/models.py:96
 msgid "Whether to publicly show pending submissions, before acceptance"
-msgstr ""
+msgstr "Om väntande förslag ska visas offentligt innan de godkänts"
 
 #: wafer/talks/models.py:106 wafer/talks/models.py:166
 msgid "talk type"
-msgstr ""
+msgstr "föredragstyp"
 
 #: wafer/talks/models.py:107
 msgid "talk types"
-msgstr ""
+msgstr "föredragstyper"
 
 #: wafer/talks/models.py:116 wafer/talks/models.py:140
 msgid "CSS class name"
-msgstr ""
+msgstr "CSS-klassnamn"
 
 #: wafer/talks/models.py:130 wafer/talks/models.py:168
 msgid "track"
-msgstr ""
+msgstr "spår"
 
 #: wafer/talks/models.py:131
 msgid "tracks"
-msgstr ""
+msgstr "spår"
 
 #: wafer/talks/models.py:151 wafer/talks/models.py:390
 msgid "talk"
-msgstr ""
+msgstr "föredrag"
 
 #: wafer/talks/models.py:152
 msgid "talks"
-msgstr ""
+msgstr "föredrag"
 
 #: wafer/talks/models.py:155 wafer/talks/templates/wafer.talks/talk.html:120
 msgid "Accepted"
-msgstr ""
+msgstr "Godkänt"
 
 #: wafer/talks/models.py:156 wafer/talks/templates/wafer.talks/talk.html:126
 #: wafer/talks/templates/wafer.talks/talks.html:65
 msgid "Not accepted"
-msgstr ""
+msgstr "Inte godkänt"
 
 #: wafer/talks/models.py:158 wafer/talks/templates/wafer.talks/talk.html:116
 #: wafer/talks/templates/wafer.talks/talks.html:63
 msgid "Under consideration"
-msgstr ""
+msgstr "Under behandling"
 
 #: wafer/talks/models.py:159 wafer/talks/templates/wafer.talks/talk.html:114
 #: wafer/talks/templates/wafer.talks/talks.html:61
 msgid "Submitted"
-msgstr ""
+msgstr "Inskickat"
 
 #: wafer/talks/models.py:160 wafer/talks/templates/wafer.talks/talk.html:118
 #: wafer/talks/templates/wafer.talks/talks.html:69
 msgid "Provisionally Accepted"
-msgstr ""
+msgstr "Preliminärt godkänt"
 
 #: wafer/talks/models.py:161 wafer/talks/templates/wafer.talks/talk.html:124
 msgid "Withdrawn"
-msgstr ""
+msgstr "Tillbakadraget"
 
 #: wafer/talks/models.py:174
 msgid "language"
-msgstr ""
+msgstr "språk"
 
 #: wafer/talks/models.py:182
 msgid "title"
-msgstr ""
+msgstr "titel"
 
 #: wafer/talks/models.py:185
 msgid "abstract"
-msgstr ""
+msgstr "sammanfattning"
 
 #: wafer/talks/models.py:186
 msgid ""
@@ -998,10 +1070,12 @@ msgid ""
 "What will they get out of it? What will you cover?<br />You can use Markdown "
 "syntax."
 msgstr ""
+"Skriv två eller tre stycken om ditt föredrag. Vilka vänder det sig till? Vad "
+"får de med sig? Vad ska du ta upp?<br />Du kan använda Markdown."
 
 #: wafer/talks/models.py:192 wafer/talks/models.py:397
 msgid "notes"
-msgstr ""
+msgstr "anteckningar"
 
 #: wafer/talks/models.py:195
 msgid ""
@@ -1010,36 +1084,41 @@ msgid ""
 "for the event, or thoughts on scheduling. These are not visible to the "
 "public."
 msgstr ""
+"Några anteckningar till konferensen? Ange till exempel bakgrund om ämnet "
+"eller talarna som inte ska publiceras, särskilda behov eller önskemål om "
+"schemat. Anteckningarna visas inte offentligt."
 
 #: wafer/talks/models.py:201
 msgid "private notes"
-msgstr ""
+msgstr "privata anteckningar"
 
 #: wafer/talks/models.py:203
 msgid "Note space for the conference organisers (not visible to submitter)"
 msgstr ""
+"Utrymme för konferensarrangörernas anteckningar (visas inte för den som "
+"skickar in)"
 
 #: wafer/talks/models.py:206
 msgid "status"
-msgstr ""
+msgstr "status"
 
 #: wafer/talks/models.py:212
 msgid "corresponding author"
-msgstr ""
+msgstr "kontaktförfattare"
 
 #: wafer/talks/models.py:214
 msgid ""
 "The person submitting the talk (and who questions regarding the talk should "
 "be addressed to)."
-msgstr ""
+msgstr "Den som skickar in föredraget och som frågor om det ska ställas till."
 
 #: wafer/talks/models.py:219
 msgid "authors"
-msgstr ""
+msgstr "författare"
 
 #: wafer/talks/models.py:224
 msgid "video"
-msgstr ""
+msgstr "video"
 
 #: wafer/talks/models.py:226
 #, python-brace-format
@@ -1048,10 +1127,13 @@ msgid ""
 "distributed by the conference, under the <a href=\"{license_url}"
 "\">{license_name} license</a>."
 msgstr ""
+"Genom att markera rutan ger du tillstånd att spela in föredraget och "
+"distribuera det via konferensen under licensen <a href=\"{license_url}\">"
+"{license_name}</a>."
 
 #: wafer/talks/models.py:235
 msgid "video reviewer"
-msgstr ""
+msgstr "videogranskare"
 
 #: wafer/talks/models.py:237
 msgid ""
@@ -1060,85 +1142,88 @@ msgid ""
 "presenter. But you can specify yourself, if you can't think of anyone else "
 "who would care."
 msgstr ""
+"E-postadress till en person som får granska och godkänna videouppgifterna. "
+"Helst någon som inte själv har fullt upp med att hålla föredrag. Du kan ange "
+"dig själv om du inte kommer på någon annan."
 
 #: wafer/talks/models.py:269
 msgid "NO CONTACT INFO"
-msgstr ""
+msgstr "KONTAKTUPPGIFTER SAKNAS"
 
 #: wafer/talks/models.py:271
 msgid "Contact Details"
-msgstr ""
+msgstr "Kontaktuppgifter"
 
 #: wafer/talks/models.py:277
 msgid "Corresponding Author"
-msgstr ""
+msgstr "Kontaktförfattare"
 
 #: wafer/talks/models.py:288
 #, python-format
 msgid "%s, et al."
-msgstr ""
+msgstr "%s med flera"
 
 #: wafer/talks/models.py:295
 msgid "Added to schedule"
-msgstr ""
+msgstr "Tillagt i schemat"
 
 #: wafer/talks/models.py:304
 msgid "Has URL"
-msgstr ""
+msgstr "Har URL"
 
 #: wafer/talks/models.py:393
 msgid "reviewer"
-msgstr ""
+msgstr "granskare"
 
 #: wafer/talks/models.py:399
 msgid "Comments on the proposal (markdown)"
-msgstr ""
+msgstr "Kommentarer till förslaget (Markdown)"
 
 #: wafer/talks/models.py:402
 #, python-format
 msgid "Review of %(title)s by %(reviewer)s (%(average_score)s)"
-msgstr ""
+msgstr "Granskning av %(title)s av %(reviewer)s (%(average_score)s)"
 
 #: wafer/talks/models.py:425
 msgid "review"
-msgstr ""
+msgstr "granskning"
 
 #: wafer/talks/models.py:426
 msgid "reviews"
-msgstr ""
+msgstr "granskningar"
 
 #: wafer/talks/models.py:441
 msgid "review aspect"
-msgstr ""
+msgstr "granskningsaspekt"
 
 #: wafer/talks/models.py:442
 msgid "review aspects"
-msgstr ""
+msgstr "granskningsaspekter"
 
 #: wafer/talks/models.py:458
 #, python-format
 msgid "Review of %(title)s by %(reviewer)s on %(aspect)s: %(score)i"
-msgstr ""
+msgstr "Granskning av %(title)s av %(reviewer)s för %(aspect)s: %(score)i"
 
 #: wafer/talks/models.py:466
 msgid "score"
-msgstr ""
+msgstr "poäng"
 
 #: wafer/talks/models.py:467
 msgid "scores"
-msgstr ""
+msgstr "poäng"
 
 #: wafer/talks/templates/wafer.talks/review_talk.html:7
 msgid "Review Talk"
-msgstr ""
+msgstr "Granska föredrag"
 
 #: wafer/talks/templates/wafer.talks/reviewed-badge.html:6
 msgid "Reviewed"
-msgstr ""
+msgstr "Granskat"
 
 #: wafer/talks/templates/wafer.talks/reviewed-badge.html:11
 msgid "Reviewed, but outdated (modified since last review)"
-msgstr ""
+msgstr "Granskat, men inaktuellt (ändrat sedan senaste granskningen)"
 
 #: wafer/talks/templates/wafer.talks/speakers.html:3
 #: wafer/talks/templates/wafer.talks/speakers.html:8
@@ -1146,102 +1231,105 @@ msgstr ""
 #: wafer/talks/templates/wafer.talks/talks.html:51
 #: wafer/talks/templates/wafer.talks/talks.html:99
 msgid "Speakers"
-msgstr ""
+msgstr "Talare"
 
 #: wafer/talks/templates/wafer.talks/speakers.html:10
 #, python-format
 msgid "%(talk_type)s Speakers"
-msgstr ""
+msgstr "Talare för %(talk_type)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:21
 msgid "Admin"
-msgstr ""
+msgstr "Administratör"
 
 #: wafer/talks/templates/wafer.talks/talk.html:25
 #: wafer/talks/templates/wafer.talks/talk.html:179
 msgid "Review"
-msgstr ""
+msgstr "Granska"
 
 #: wafer/talks/templates/wafer.talks/talk.html:30
 msgid "Speaker:"
 msgid_plural "Speakers:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Talare:"
+msgstr[1] "Talare:"
 
 #: wafer/talks/templates/wafer.talks/talk.html:45
 msgid "Bio"
-msgstr ""
+msgstr "Biografi"
 
 #: wafer/talks/templates/wafer.talks/talk.html:49
 msgid "Not provided"
-msgstr ""
+msgstr "Inte angivet"
 
 #: wafer/talks/templates/wafer.talks/talk.html:57
 #, python-format
 msgid "Language: %(language)s"
-msgstr ""
+msgstr "Språk: %(language)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:65
 #, python-format
 msgid "Track: %(track)s"
-msgstr ""
+msgstr "Spår: %(track)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:72
 #: wafer/talks/templates/wafer.talks/talks.html:33
 #: wafer/talks/templates/wafer.talks/talks.html:95
 msgid "Talk"
-msgstr ""
+msgstr "Föredrag"
 
 #: wafer/talks/templates/wafer.talks/talk.html:72
 #, python-format
 msgid "Type: %(talk_type)s"
-msgstr ""
+msgstr "Typ: %(talk_type)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:80
 #, python-format
 msgid "Room: %(venue)s"
-msgstr ""
+msgstr "Sal: %(venue)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:86
 #, python-format
 msgid "Time: %(start_time)s"
-msgstr ""
+msgstr "Tid: %(start_time)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:92
 #, python-format
 msgid "Duration: %(hours)s:%(minutes)s"
-msgstr ""
+msgstr "Längd: %(hours)s:%(minutes)s"
 
 #: wafer/talks/templates/wafer.talks/talk.html:103
 msgid "Submission:"
-msgstr ""
+msgstr "Inlämning:"
 
 #: wafer/talks/templates/wafer.talks/talk.html:106
 #: wafer/talks/templates/wafer.talks/talks.html:58
 msgid "Late submission"
-msgstr ""
+msgstr "Sen inlämning"
 
 #: wafer/talks/templates/wafer.talks/talk.html:112
 msgid "Status:"
-msgstr ""
+msgstr "Status:"
 
 #: wafer/talks/templates/wafer.talks/talk.html:138
 msgid "<h2>Talk Notes</h2> <p>(The following is not visible to attendees.)</p>"
 msgstr ""
+"<h2>Föredragsanteckningar</h2> <p>(Följande visas inte för deltagarna.)</p>"
 
 #: wafer/talks/templates/wafer.talks/talk.html:154
 msgid ""
 "<h2>Private notes</h2> <p>(The following is not visible to submitters or "
 "attendees.)</p>"
 msgstr ""
+"<h2>Privata anteckningar</h2> <p>(Följande visas inte för dem som skickar in "
+"eller för deltagarna.)</p>"
 
 #: wafer/talks/templates/wafer.talks/talk.html:167
 msgid "URLs"
-msgstr ""
+msgstr "URL:er"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:9
 msgid "Edit Talk"
-msgstr ""
+msgstr "Redigera föredrag"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:12
 #, python-format
@@ -1249,18 +1337,20 @@ msgid ""
 "<p>Submitted by <a "
 "href=\"%(corresponding_author_url)s\">%(corresponding_author_name)s</a>.</p>"
 msgstr ""
+"<p>Inskickat av <a href=\"%(corresponding_author_url)s\">%"
+"(corresponding_author_name)s</a>.</p>"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:17
 msgid "Talk Submission"
-msgstr ""
+msgstr "Föredragsinlämning"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:22
 msgid "<em>Talk submission is closed</em>"
-msgstr ""
+msgstr "<em>Inlämningen av föredrag är stängd</em>"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:32
 msgid "Your Biography"
-msgstr ""
+msgstr "Din biografi"
 
 #: wafer/talks/templates/wafer.talks/talk_form.html:41
 #, python-format
@@ -1268,24 +1358,26 @@ msgid ""
 "Please <a href=\"%(edit_bio_url)s\">add a speaker biography</a> before "
 "submitting a talk."
 msgstr ""
+"<a href=\"%(edit_bio_url)s\">Lägg till en talarbiografi</a> innan du skickar "
+"in ett föredrag."
 
 #: wafer/talks/templates/wafer.talks/talk_tracks.html:3
 #: wafer/talks/templates/wafer.talks/talk_tracks.html:6
 msgid "Tracks"
-msgstr ""
+msgstr "Spår"
 
 #: wafer/talks/templates/wafer.talks/talk_types.html:3
 #: wafer/talks/templates/wafer.talks/talk_types.html:6
 msgid "Talk Types"
-msgstr ""
+msgstr "Föredragstyper"
 
 #: wafer/talks/templates/wafer.talks/talk_types.html:15
 msgid "No talk types defined."
-msgstr ""
+msgstr "Inga föredragstyper har definierats."
 
 #: wafer/talks/templates/wafer.talks/talk_withdraw.html:5
 msgid "Confirm Talk Withdrawal"
-msgstr ""
+msgstr "Bekräfta att föredraget dras tillbaka"
 
 #: wafer/talks/templates/wafer.talks/talk_withdraw.html:7
 #, python-format
@@ -1294,22 +1386,25 @@ msgid ""
 "href=\"%(talk_url)s\">\"%(talk_title)s\"</a>.<br> This cannot be undone "
 "without help from the site administrators."
 msgstr ""
+"Du håller på att dra tillbaka föredraget <a href=\"%(talk_url)s\">”%"
+"(talk_title)s”</a>.<br> Detta kan inte ångras utan hjälp från webbplatsens "
+"administratörer."
 
 #: wafer/talks/templates/wafer.talks/talk_withdraw.html:14
 msgid "Confirm Withdrawal"
-msgstr ""
+msgstr "Bekräfta tillbakadragning"
 
 #: wafer/talks/templates/wafer.talks/talks.html:4
 msgid "Talks"
-msgstr ""
+msgstr "Föredrag"
 
 #: wafer/talks/templates/wafer.talks/talks.html:9
 msgid "All Submitted Talks"
-msgstr ""
+msgstr "Alla inskickade föredrag"
 
 #: wafer/talks/templates/wafer.talks/talks.html:11
 msgid "Planned Talks"
-msgstr ""
+msgstr "Planerade föredrag"
 
 #: wafer/talks/templates/wafer.talks/talks.html:13
 msgid ""
@@ -1319,190 +1414,200 @@ msgid ""
 "          yet been reviewed, accepted, or scheduled.\n"
 "        "
 msgstr ""
+"\n"
+"          Den här listan innehåller inskickade ”un-conference”-evenemang som "
+"ännu inte\n"
+"          har granskats, godkänts eller schemalagts.\n"
+"        "
 
 #: wafer/talks/templates/wafer.talks/talks.html:19
 msgid "Accepted Talks"
-msgstr ""
+msgstr "Godkända föredrag"
 
 #: wafer/talks/templates/wafer.talks/talks.html:40
 #: wafer/talks/templates/wafer.talks/talks.html:97
 msgid "Track"
-msgstr ""
+msgstr "Spår"
 
 #: wafer/talks/templates/wafer.talks/talks.html:47
 #: wafer/talks/templates/wafer.talks/talks.html:98
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: wafer/talks/templates/wafer.talks/talks.html:67
 msgid "Talk Cancelled"
-msgstr ""
+msgstr "Föredrag inställt"
 
 #: wafer/talks/templates/wafer.talks/talks.html:104
 msgid "No talks accepted yet."
-msgstr ""
+msgstr "Inga föredrag har godkänts ännu."
 
 #: wafer/templates/403.html:4
 msgid "Forbidden"
-msgstr ""
+msgstr "Förbjudet"
 
 #: wafer/templates/403.html:5
 msgid "You are not authorized to make this request."
-msgstr ""
+msgstr "Du har inte behörighet att göra den här begäran."
 
 #: wafer/templates/404.html:4
 msgid "Page not found"
-msgstr ""
+msgstr "Sidan hittades inte"
 
 #: wafer/templates/404.html:5
 msgid "The page you requested cannot be found."
-msgstr ""
+msgstr "Sidan du begärde hittades inte."
 
 #: wafer/templates/500.html:4
 msgid "Internal server error"
-msgstr ""
+msgstr "Internt serverfel"
 
 #: wafer/templates/500.html:5
 msgid "Something went wrong while preparing the page that was requested."
-msgstr ""
+msgstr "Något gick fel när den begärda sidan förbereddes."
 
 #: wafer/templates/markitup/preview.html:5
 msgid "This is only a preview of the page. It has not yet been updated."
 msgstr ""
+"Det här är bara en förhandsvisning av sidan. Den har ännu inte uppdaterats."
 
 #: wafer/templates/wafer/index.html:6
 msgid "Index page missing"
-msgstr ""
+msgstr "Indexsidan saknas"
 
 #: wafer/templates/wafer/index.html:7
 msgid "Create a Page called 'index'."
-msgstr ""
+msgstr "Skapa en sida med namnet 'index'."
 
 #: wafer/templates/wafer/nav.html:58
 #, python-format
 msgid "%(name)s's profile"
-msgstr ""
+msgstr "Profil för %(name)s"
 
 #: wafer/templates/wafer/nav.html:64
 msgid "Site admin"
-msgstr ""
+msgstr "Webbplatsadministration"
 
 #: wafer/templates/wafer/nav.html:68
 msgid "Log out"
-msgstr ""
+msgstr "Logga ut"
 
 #: wafer/templates/wafer/nav.html:76
 msgid "Sign up / Log In"
-msgstr ""
+msgstr "Registrera dig / Logga in"
 
 #: wafer/tickets/admin.py:10
 msgid "ticket claimed"
-msgstr ""
+msgstr "biljett registrerad"
 
 #: wafer/tickets/admin.py:15
 msgid "Ticket has been claimed"
-msgstr ""
+msgstr "Biljetten har registrerats"
 
 #: wafer/tickets/admin.py:16
 msgid "Ticket is unclaimed"
-msgstr ""
+msgstr "Biljetten har inte registrerats"
 
 #: wafer/tickets/forms.py:18
 msgid "Claim"
-msgstr ""
+msgstr "Gör anspråk på"
 
 #: wafer/tickets/forms.py:25
 msgid ""
 "There is no ticket with that barcode that's we're aware of being sold, yet. "
 "Please check it, and if correct, contact us."
 msgstr ""
+"Vi känner ännu inte till någon såld biljett med den streckkoden. Kontrollera "
+"den och kontakta oss om den stämmer."
 
 #: wafer/tickets/forms.py:30
 msgid "This ticket has already been claimed, by another user."
-msgstr ""
+msgstr "En annan användare har redan gjort anspråk på biljetten."
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:6
 msgid "Ticket sales are not currently open"
-msgstr ""
+msgstr "Biljettförsäljningen är inte öppen just nu"
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:8
 msgid "Unable to claim tickets. Maybe you already have one?"
-msgstr ""
+msgstr "Det gick inte att göra anspråk på biljetter. Du kanske redan har en?"
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:11
 msgid "Registration"
-msgstr ""
+msgstr "Registrering"
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:12
 msgid "Registration is via Quicket."
-msgstr ""
+msgstr "Registrering sker via Quicket."
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:16
 msgid "Ticket claim"
-msgstr ""
+msgstr "Gör anspråk på biljett"
 
 #: wafer/tickets/templates/wafer.tickets/claim.html:18
 msgid ""
 "Once you have registered, claim your ticket here, to confirm your "
 "registration."
 msgstr ""
+"När du har registrerat dig kan du göra anspråk på biljetten här för att "
+"bekräfta registreringen."
 
 #: wafer/users/admin.py:39
 msgid "profile"
-msgstr ""
+msgstr "profil"
 
 #: wafer/users/admin.py:40
 msgid "profiles"
-msgstr ""
+msgstr "profiler"
 
 #: wafer/users/forms.py:71
 msgid "<p>Code Hosting Profiles</p>"
-msgstr ""
+msgstr "<p>Profiler på kodvärdar</p>"
 
 #: wafer/users/forms.py:75
 msgid "<p>Social Profiles</p>"
-msgstr ""
+msgstr "<p>Sociala profiler</p>"
 
 #: wafer/users/models.py:33
 msgid "user profile"
-msgstr ""
+msgstr "användarprofil"
 
 #: wafer/users/models.py:34
 msgid "user profiles"
-msgstr ""
+msgstr "användarprofiler"
 
 #: wafer/users/models.py:38
 msgid "contact number"
-msgstr ""
+msgstr "kontaktnummer"
 
 #: wafer/users/models.py:39
 msgid "bio"
-msgstr ""
+msgstr "biografi"
 
 #: wafer/users/models.py:41
 msgid "homepage"
-msgstr ""
+msgstr "webbplats"
 
 #: wafer/users/templates/wafer.users/edit_profile.html:5
 msgid "Edit Profile:"
-msgstr ""
+msgstr "Redigera profil:"
 
 #: wafer/users/templates/wafer.users/edit_user.html:5
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:6
 msgid "Edit Account"
-msgstr ""
+msgstr "Redigera konto"
 
 #: wafer/users/templates/wafer.users/edit_user.html:10
 msgid "Change Password"
-msgstr ""
+msgstr "Ändra lösenord"
 
 #: wafer/users/templates/wafer.users/snippets/profile_20-bio.html:14
 msgid "Changing your mugshot"
-msgstr ""
+msgstr "Ändra profilbild"
 
 #: wafer/users/templates/wafer.users/snippets/profile_20-bio.html:15
 msgid "Edit Mugshot"
-msgstr ""
+msgstr "Redigera profilbild"
 
 #: wafer/users/templates/wafer.users/snippets/profile_20-bio.html:17
 msgid ""
@@ -1510,64 +1615,69 @@ msgid ""
 "(which falls back to <a href=\"https://secure.gravatar.com/\">Gravatar</a>)."
 "<br> Change your picture there."
 msgstr ""
+"Bilder tillhandahålls av <a href=\"https://www.libravatar.org/\">libravatar</"
+"a> (som använder <a href=\"https://secure.gravatar.com/\">Gravatar</a> som "
+"reserv).<br> Ändra din bild där."
 
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:7
 msgid "Edit Profile"
-msgstr ""
+msgstr "Redigera profil"
 
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:17
 msgctxt "conference"
 msgid "Update registration"
-msgstr ""
+msgstr "Uppdatera registrering"
 
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:17
 msgctxt "conference"
 msgid "Register"
-msgstr ""
+msgstr "Registrera dig"
 
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:20
 msgctxt "conference"
 msgid "Unregister"
-msgstr ""
+msgstr "Avregistrera"
 
 #: wafer/users/templates/wafer.users/snippets/profile_25-menu.html:24
 msgid "Submit Talk Proposal"
-msgstr ""
+msgstr "Skicka in föredragsförslag"
 
 #: wafer/users/templates/wafer.users/snippets/profile_30-registered.html:9
 msgid "Registered"
-msgstr ""
+msgstr "Registrerad"
 
 #: wafer/users/templates/wafer.users/snippets/profile_30-registered.html:15
 msgid ""
 "<strong>WARNING:</strong> Talk proposal submitted, but speaker hasn't "
 "registered to attend."
 msgstr ""
+"<strong>VARNING:</strong> Ett föredragsförslag har skickats in, men talaren "
+"har inte registrerat sig för att delta."
 
 #: wafer/users/templates/wafer.users/snippets/profile_30-registered.html:20
 msgid "Register now!"
-msgstr ""
+msgstr "Registrera dig nu!"
 
 #: wafer/users/templates/wafer.users/snippets/profile_40-talks.html:6
 msgid "Accepted Talks:"
-msgstr ""
+msgstr "Godkända föredrag:"
 
 #: wafer/users/templates/wafer.users/snippets/profile_40-talks.html:23
 msgid "Cancelled Talks:"
-msgstr ""
+msgstr "Inställda föredrag:"
 
 #: wafer/users/templates/wafer.users/snippets/profile_40-talks.html:42
 msgid "Provisionally Accepted Talks:"
-msgstr ""
+msgstr "Preliminärt godkända föredrag:"
 
 #: wafer/users/templates/wafer.users/snippets/profile_40-talks.html:59
 msgid "Submitted or Under Consideration Talks:"
-msgstr ""
+msgstr "Inskickade föredrag eller föredrag under behandling:"
 
 #: wafer/users/templates/wafer.users/users.html:3
 msgid "Users"
-msgstr ""
+msgstr "Användare"
 
 #: wafer/users/templates/wafer.users/users.html:5
 msgid "Users:"
-msgstr ""
+msgstr "Användare:"
